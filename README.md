@@ -1,6 +1,6 @@
 ## J CHAVEZ 👋
 
-Estudiante de Ingenieria Eectronica - UTN FRH.
+Estudiante de Ingenieria Electronica - UTN FRH.
 
 ## Tecnologias
 
