@@ -1,9 +1,8 @@
-## Hi there 👋
+## J CHAVEZ 👋
 
-<!--
-**jch-ching/jch-ching** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de Ingenieria Eectronica - UTN FRH.
 
-Here are some ideas to get you started:
+## Tecnologias
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
